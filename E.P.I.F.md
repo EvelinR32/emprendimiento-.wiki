@@ -1,0 +1,1 @@
+Nuestra pagina trata de brindarle confort a los usuarios a la hora de comprar y vender cosas. 
