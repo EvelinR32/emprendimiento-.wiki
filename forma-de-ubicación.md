@@ -1,0 +1,1 @@
+puede acceder por medio de una pagina con su nombre o en caso tal con sus iniciales; y/o por medio de una app 
