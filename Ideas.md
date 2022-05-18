@@ -6,3 +6,4 @@ Nuestra idea es:
 
 * La pagina también es para crecer su clientela y formar  lazos con demás personas las cuales vivan lejos y están interesados en el producto a venta 
 
+*la pagina promete que su dinero no se perderá 
