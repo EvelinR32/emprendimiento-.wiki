@@ -1,2 +1,3 @@
-# Hacer pedidos en línea con seguridad
-# Pagar con seguridad de perder su dinero 
+###  Hacer pedidos en línea con seguridad
+###   Pagar sus compras con seguridad
+### Comprar y vender productos de manera facil
