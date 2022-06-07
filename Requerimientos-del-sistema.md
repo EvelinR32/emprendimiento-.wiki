@@ -1,4 +1,5 @@
-# Funcionales 
+# Funcionales
+Regitrar usuarios
 Métodos de pago digital
 Organizar los datos del usuarios 
 Método de envío seguro
