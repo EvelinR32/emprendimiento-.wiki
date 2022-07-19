@@ -1,4 +1,0 @@
-- Ayudamos a que la compra y venta sea de forma rápida y segura.
-- A crear nuevos lazos entre comprador y vendedor.
-- Ayudamos a las personas a ser nuevos emprendedores.
-- También promocionamos tu negocio y en el proceso tus productos.
