@@ -1,1 +1,0 @@
-![](https://github.com/EvelinR32/emprendimiento-/blob/main/paque.drawio.png)
